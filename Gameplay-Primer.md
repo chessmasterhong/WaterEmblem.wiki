@@ -20,6 +20,8 @@ Over the course of development, there are a few features from the original Fire 
 
 2. Not all highlighted tiles are actually reachable. This is due to some tiles not being passable (such as water, mountains, cliffs). **If you select a tile which cannot be moved to, press the ESCAPE key to reset and pick a new tile**. 
 
+3. There is no ranged combat at the moment. All spells and weapons can only attack adjacent units. 
+
 #### New Features
 
 ### Randomization of items, stats, and enemy classes
