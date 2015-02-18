@@ -6,42 +6,42 @@ Throughout the course of your adventure, you will encounter various items and we
 
 ### ![Angelic Robe](imgs/weapons/angelic_robe.png) Angelic Robe
 
-**Type**: Consumable
-**Description**: Increases max Hit Points by 7. 
+**Type**: Consumable   
+**Description**: Increases max Hit Points by 7.    
 
-### ![Elixir](imgs/weapons/elixir.png) Elixir
+### ![Elixir](imgs/weapons/elixir.png) Elixir  
 
-**Type**: Consumable
-**Description**: Recovers 20 Hit Points.
+**Type**: Consumable   
+**Description**: Recovers 20 Hit Points.   
 
-### ![Energy Drop](imgs/weapons/energy_drop.png) Energy Drop
+### ![Energy Drop](imgs/weapons/energy_drop.png) Energy Drop   
 
-**Type**: Consumable
-**Description**: Increases max MAG/STR by 2. 
+**Type**: Consumable   
+**Description**: Increases max MAG/STR by 2.    
 
-### ![Vulnerary](imgs/weapons/vulnerary.png) Vulnerary
+### ![Vulnerary](imgs/weapons/vulnerary.png) Vulnerary   
 
-**Type**: Consumable
-**Description**: Recovers 10 Hit Points.
+**Type**: Consumable   
+**Description**: Recovers 10 Hit Points.   
 
-#### Staves
+#### Staves    
 
 
-### ![Heal Staff](imgs/weapons/healStaff.png) Heal Staff
+### ![Heal Staff](imgs/weapons/healStaff.png) Heal Staff  
 
-**Type**: Axe
-**Attack**: 0
-**Weight**: 3
-**Crit**: 0
-**Hit**: 0	
-**Uses**: 45
-**Cost**: 9000
-**Descriptions**: Recovers another unit's Hit Points equal to one-half of the user's MAG stat.
+**Type**: Axe   
+**Attack**: 0   
+**Weight**: 3   
+**Crit**: 0   
+**Hit**: 0	   
+**Uses**: 45   
+**Cost**: 9000   
+**Descriptions**: Recovers another unit's Hit Points equal to one-half of the user's MAG stat.   
 
 
 #### Axes
 
-### ![Armads](imgs/weapons/armads.png) Armads
+### ![Armads](imgs/weapons/armads.png) Armads   
 
 **Type**: Axe
 **Attack**: 20
@@ -326,9 +326,9 @@ Throughout the course of your adventure, you will encounter various items and we
 **Attack**: 5
 **Weight**: 5
 **Crit**: 0
-**Hit**: 70
-**Uses**: 20
-**Cost**: 460
+**Hit**: 70  
+**Uses**: 20  
+**Cost**: 460  
 
 
 
