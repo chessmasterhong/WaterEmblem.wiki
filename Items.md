@@ -321,14 +321,14 @@ Throughout the course of your adventure, you will encounter various items and we
 #### Miscellaneous
 
 ### ![Dragon Breath](imgs/weapons/dragonbreath.png) Dragon Breath
-
-**Type**: Misc. 
-**Attack**: 5
-**Weight**: 5
-**Crit**: 0
-**Hit**: 70  
-**Uses**: 20  
-**Cost**: 460  
+ 
+**Type**: Misc.    
+**Attack**: 5    
+**Weight**: 5   
+**Crit**: 0   
+**Hit**: 70     
+**Uses**: 20     
+**Cost**: 460    
 
 
 
