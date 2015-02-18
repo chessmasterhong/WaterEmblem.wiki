@@ -35,8 +35,9 @@ Gameplay progresses exactly the same way it does in Fire Emblem.
 
 1. Opening chapter cutscene.
 2. Begin the map, in which the player must complete an objective in order to progress to the next chapter.
-3. Use your units to defeat the enemy army. **At any moment, if the main character (Jaffar) dies, you will get a Game Over**. 
+3. Use your units to defeat the enemy army. You can only move each unit once per turn. **If the main character (Jaffar) dies, you will get a Game Over**. 
 4. Player units that die will be gone forever, so move them wisely!
+5. After **attacking**, a unit's turn will be used up. 
 
 #### Gameplay Mechanics
 
@@ -57,8 +58,21 @@ Throughout the game, there are various terrain tiles which the player can step o
 
 (INSERT TERRAIN MODAL HERE)
 
+### Trading
 
+In order to trade, move a friendly unit next to another friendly unit, then select **Trade**. Both units inventories will be displayed. In order to trade:
 
+* Click one item on both units' inventory, and the items will be swapped. 
+* You may trade repeatedly in a single turn, or with other units. Trading does **not** end your turn. 
 
+(INSERT TRADE SCREEN HERE)
+
+### Healing
+
+Currently, the only playable unit that can heal is **Nino**. You may equip a **Heal** staff, then move next to an adjacent player unit that has taken damage, and replenish some HP. 
+
+**NOTE:** You may **not** fight with a staff equipped, it will leave you defenseless. Equip staffs wisely. 
+
+(INSERT HEALING SCREEN HERE)
 
 
