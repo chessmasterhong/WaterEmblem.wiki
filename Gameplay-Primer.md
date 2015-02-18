@@ -53,7 +53,7 @@ During battle, there are a handful of things that the player can do to aid them 
 5. A player can move by clicking a tile on the map.
 6. A player can move towards an enemy, and initiate combat. 
 7. A player can enter a shop and purchase/sell items. 
-8. **Jaffar, the main character** can move onto the boss tile and **Seize** it, based on the battle objective. 
+8. **Jaffar, the main character** can move onto the boss tile and **Seize** it, based on the battle objective.  
 
 ### Terrain
 
@@ -106,6 +106,15 @@ If at any time you select a tile you do not wish to move to, **press ESCAPE** to
 A player can enter combat by moving adjacent to an enemy unit and selecting **ATTACK** from the menu. Once this selection has occurred, the player unit initiating the attack must then **left-click** an enemy to enter combat against them (in the case that there are multiple targets surrounding the player unit).
 
 ![Attack](imgs/attack.gif)
+
+Before entering combat, you can see the summary of the battle. This includes:
+
+1. How much HP both units have.
+2. Equipped weapons of both units.
+3. How much damage each unit can do to each other.
+4. Hit rate of both units.
+
+During battle, if the **enemy** or **player** has a **significantly** higher **attack speed (AS)** than the other unit, then they will **attack twice** during combat. 
 
 ### Shopping
 
