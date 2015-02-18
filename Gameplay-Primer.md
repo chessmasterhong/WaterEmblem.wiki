@@ -58,7 +58,7 @@ During battle, there are a handful of things that the player can do to aid them 
 
 Throughout the game, there are various terrain tiles which the player can step on. By staying on these tiles, the player can get various additions to their **DEF** and **AVOID**. The terrain modal shown below will display the bonuses awarded for the tile that the cursor is hovering over. Use these terrains to your advantage in battle! 
 
-(INSERT TERRAIN MODAL HERE)
+![Terrain](imgs/terrain.png)
 
 ### Trading
 
