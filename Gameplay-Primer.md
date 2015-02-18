@@ -1,5 +1,13 @@
 Welcome to the gameplay primer section! Whether you are a returning veteran or a newcomer, be sure to read this section.
 
+#### Controls
+
+* **Left-click**: Moves a player to a selected tile, confirms choices on menus and for initiating battle.
+* **Right-click**: Clicking an **empty** tile will bring up the Suspend, End Turn menus. 
+* **Shift while cursor is over a unit**: Will bring up the unit summary screen. Pressing up/down will also cycle through all the units on the map.
+* **Enter**: Will bring up the battle summary screen, showing total gold, main character, and **battle objective**. 
+* **Escape**: Will clear any and all menus, and undo actions taken (resetting selected movement tile, for example). 
+
 #### Gameplay Changes
 
 While WaterEmblem features similar animations and play style to the original Fire Emblem series, there are a few notable changes/features that have (**and have not**) been implemented. 
@@ -8,7 +16,7 @@ While WaterEmblem features similar animations and play style to the original Fir
 
 Over the course of development, there are a few features from the original Fire Emblem series that have **not** been implemented. These features are:
 
-1. Ability to select which player to move at any given time. Currently, players will cycle as follows: **jaffar** -> **Nino** -> **Karel** -> **Heath**. 
+1. Ability to select which player to move at any given time. Currently, players will cycle as follows: **Jaffar** -> **Nino** -> **Karel** -> **Heath**. 
 
 2. Not all highlighted tiles are actually reachable. This is due to some tiles not being passable (such as water, mountains, cliffs). **If you select a tile which cannot be moved to, press the ESCAPE key to reset and pick a new tile**. 
 
@@ -27,7 +35,8 @@ Gameplay progresses exactly the same way it does in Fire Emblem.
 
 1. Opening chapter cutscene.
 2. Begin the map, in which the player must complete an objective in order to progress to the next chapter.
-3. Closing chapter cutscene. 
+3. Use your units to defeat the enemy army. **At any moment, if the main character (Jaffar) dies, you will get a Game Over**. 
+4. Player units that die will be gone forever, so move them wisely!
 
 #### Gameplay Mechanics
 
@@ -41,4 +50,15 @@ During battle, there are a handful of things that the player can do to aid them 
 6. A player can move towards an enemy, and initiate combat. 
 7. A player can enter a shop and purchase/sell items. 
 8. **Jaffar, the main character** can move onto the boss tile and **Seize** it, based on the battle objective. 
+
+### Terrain
+
+Throughout the game, there are various terrain tiles which the player can step on. By staying on these tiles, the player can get various additions to their **DEF** and **AVOID**. The terrain modal shown below will display the bonuses awarded for the tile that the cursor is hovering over. Use these terrains to your advantage in battle! 
+
+(INSERT TERRAIN MODAL HERE)
+
+
+
+
+
 
