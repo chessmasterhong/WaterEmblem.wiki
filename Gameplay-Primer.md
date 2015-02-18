@@ -32,6 +32,19 @@ Over the course of development, there are a few features from the original Fire 
 4. Enemy/Player items are **randomized**, within a certain degree. Bosses have unique weapons, as well.
 5. Defeating enemies will cause a **random item** to be dropped each time. Save those special items :)
 
+#### Unit Stats
+
+Each unit is defined by various stats. 
+
+1. **Hit Points (HP)**: The number of hit points a unit has. Once this reaches 0, that unit will die and disappear from the battlefield forever. 
+2. **Defense (DEF)**: Decreases damage done to this unit. Damage taken is calculated as **ATTACKING UNIT's ATTACK POWER - DEFENDING UNIT's DEF**.
+3. **Hit**: The chances of hitting during battle. This is calculate by the unit's skill stat plus their equipped weapon, minus the **AVOID** of the defending unit. 
+4. **Speed (AGL)**: Determines **Attack Speed** and **Avoid**. 
+5. **Critical (CRIT)**: Chance of performing a **critical hit**, dealing **three times the normal amount of damage**. 
+6. **Attack (ATK)**: Total attack power. Calculated by **MAG/STR + Equipped Weapon**. 
+7. **Luck (Dodge)**: Decreases chance of being hit by a critical hit. 
+
+
 #### Gameplay Flow
 
 Gameplay progresses exactly the same way it does in Fire Emblem. 
@@ -88,6 +101,8 @@ Items such as **Energy Drop**, **Angelic Robe**, **Vulnerary** and **Elixir** ar
 4. **Elixir**: Recovers 20 HP.
 
 ![Item Use](imgs/item_use.gif)
+
+Equipping items works the same way. 
 
 ### Movement
 
