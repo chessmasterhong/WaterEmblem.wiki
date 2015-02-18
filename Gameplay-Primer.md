@@ -143,4 +143,4 @@ There are numerous ways to take turn the tides of battle in your favor. These in
 
 1. Being careful of rushing too far ahead. Some enemies move once you get into close proximity, while others will move on certain turns. Try to find a right balance of pushing forward, while being reserved.
 2. Use terrain to your advantage and reap the bonuses.
-3. Pay attention to the weapons wielded by your opponent. **Swords beat Axes**, **Axes beat Lances**, and **Lances beat Swords**. Units at an advantage will gain increased *ATTACK** and **HIT RATE**, and units at a disadvantage will lose **ATTACK** and **HIT RATE**. 
+3. Pay attention to the weapons wielded by your opponent. **Swords beat Axes**, **Axes beat Lances**, and **Lances beat Swords**. Units at an advantage will gain increased **ATTACK** and **HIT RATE**, and units at a disadvantage will lose **ATTACK** and **HIT RATE**. 
