@@ -12,12 +12,33 @@ Over the course of development, there are a few features from the original Fire 
 
 2. Not all highlighted tiles are actually reachable. This is due to some tiles not being passable (such as water, mountains, cliffs). **If you select a tile which cannot be moved to, press the ESCAPE key to reset and pick a new tile**. 
 
-### Enemy, Stats, Item changes
+#### New Features
+
+### Randomization of items, stats, and enemy classes
 
 1. Enemy classes are **randomized**, with the exception of bosses. Each time you play through the game, you can expect to see a different set of enemy units.
 2. Enemy stats are **randomized**, within a certain degree as to not overwhelm the player.
 3. Player stats are **randomized**, also within a certain degree to give the player a chance at beating the game.
 4. Enemy/Player items are **randomized**, within a certain degree. Bosses have unique weapons, as well.
 
+#### Gameplay Flow
 
+Gameplay progresses exactly the same way it does in Fire Emblem. 
+
+1. Opening chapter cutscene.
+2. Begin the map, in which the player must complete an objective in order to progress to the next chapter.
+3. Closing chapter cutscene. 
+
+#### Gameplay Mechanics
+
+During battle, there are a handful of things that the player can do to aid them in battle. These include:
+
+1. Using the terrain to their advantage. Certain terrains provide bonuses to **DEF** and **AVOID**. 
+2. Player units can trade between each other.
+3. A player which can equip a staff can heal an adjacent unit. 
+4. A player can equip weapons / use consumable items.
+5. A player can move by clicking a tile on the map.
+6. A player can move towards an enemy, and initiate combat. 
+7. A player can enter a shop and purchase/sell items. 
+8. **Jaffar, the main character** can move onto the boss tile and **Seize** it, based on the battle objective. 
 
