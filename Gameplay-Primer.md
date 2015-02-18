@@ -104,4 +104,9 @@ A player can enter combat by moving adjacent to an enemy unit and selecting **AT
 
 (INSERT COMBAT HERE)
 
+### Shopping
+
+Stepping onto a shop tile (shown below) will allow the player to enter the shop, in which they can purchase or sell items. 
+
+(INSERT SHOPPING HERE)
 
