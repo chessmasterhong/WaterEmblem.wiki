@@ -30,6 +30,7 @@ Over the course of development, there are a few features from the original Fire 
 2. Enemy stats are **randomized**, within a certain degree as to not overwhelm the player.
 3. Player stats are **randomized**, also within a certain degree to give the player a chance at beating the game.
 4. Enemy/Player items are **randomized**, within a certain degree. Bosses have unique weapons, as well.
+5. Defeating enemies will cause a **random item** to be dropped each time. Save those special items :)
 
 #### Gameplay Flow
 
