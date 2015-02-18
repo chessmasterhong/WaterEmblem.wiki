@@ -75,4 +75,33 @@ Currently, the only playable unit that can heal is **Nino**. You may equip a **H
 
 (INSERT HEALING SCREEN HERE)
 
+### Using items
+
+Items such as **Energy Drop**, **Angelic Robe**, **Vulnerary** and **Elixir** are consumable items which have the following effects:
+
+1. **Energy Drop**: Permanently increases unit's strength by **2**.
+2. **Angelic Robe**: Permanently increases unit's max health by **7**. 
+3. **Vulnerary**: Recovers 10 HP.
+4. **Elixir**: Recovers 20 HP.
+
+(INSERT USING ITEMS SCREEN HERE)
+
+### Movement
+
+Left-click a highlighted tile to move onto. The following tiles are **not** suitable targets*
+
+1. You cannot move onto a tile occupied by a unit (both enemy/player).
+2. You cannot move onto certain tiles (water, cliffs, mountains).
+3. You cannot move onto any tile on the edge of the map.
+
+If at any time you select a tile you do not wish to move to, **press ESCAPE** to undo and re-select a tile.
+
+(INSERT MOVEMENT HERE)
+
+### Combat
+
+A player can enter combat by moving adjacent to an enemy unit and selecting **ATTACK** from the menu. Once this selection has occurred, the player unit initiating the attack must then **left-click** an enemy to enter combat against them (in the case that there are multiple targets surrounding the player unit).
+
+(INSERT COMBAT HERE)
+
 
