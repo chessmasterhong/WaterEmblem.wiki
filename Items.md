@@ -308,7 +308,7 @@ Throughout the course of your adventure, you will encounter various items and we
 **Uses**: 30    
 **Cost**: 900    
 
-### ![Forblaze](imgs/weapons/forblaze.png) forblaze
+### ![Forblaze](imgs/weapons/forblaze.png) Forblaze
 
 **Type**: Tome   
 **Attack**: 20   
