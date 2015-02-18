@@ -58,7 +58,7 @@ During battle, there are a handful of things that the player can do to aid them 
 
 Throughout the game, there are various terrain tiles which the player can step on. By staying on these tiles, the player can get various additions to their **DEF** and **AVOID**. The terrain modal shown below will display the bonuses awarded for the tile that the cursor is hovering over. Use these terrains to your advantage in battle! 
 
-![Terrain](imgs/terrain.png)
+![Terrain](imgs/terrain.gif)
 
 ### Trading
 
@@ -67,7 +67,7 @@ In order to trade, move a friendly unit next to another friendly unit, then sele
 * Click one item on both units' inventory, and the items will be swapped. 
 * You may trade repeatedly in a single turn, or with other units. Trading does **not** end your turn. 
 
-(INSERT TRADE SCREEN HERE)
+![Trade](imgs/trade.gif)
 
 ### Healing
 
@@ -75,7 +75,7 @@ Currently, the only playable unit that can heal is **Nino**. You may equip a **H
 
 **NOTE:** You may **not** fight with a staff equipped, it will leave you defenseless. Equip staffs wisely. 
 
-(INSERT HEALING SCREEN HERE)
+![Healing](imgs/healing.gif)
 
 ### Using items
 
@@ -86,7 +86,7 @@ Items such as **Energy Drop**, **Angelic Robe**, **Vulnerary** and **Elixir** ar
 3. **Vulnerary**: Recovers 10 HP.
 4. **Elixir**: Recovers 20 HP.
 
-(INSERT USING ITEMS SCREEN HERE)
+![Item Use](imgs/item_use.gif)
 
 ### Movement
 
@@ -98,17 +98,17 @@ Left-click a highlighted tile to move onto. The following tiles are **not** suit
 
 If at any time you select a tile you do not wish to move to, **press ESCAPE** to undo and re-select a tile.
 
-(INSERT MOVEMENT HERE)
+![Movement](imgs/movement.gif)
 
 ### Combat
 
 A player can enter combat by moving adjacent to an enemy unit and selecting **ATTACK** from the menu. Once this selection has occurred, the player unit initiating the attack must then **left-click** an enemy to enter combat against them (in the case that there are multiple targets surrounding the player unit).
 
-(INSERT COMBAT HERE)
+![Attack](imgs/attack.gif)
 
 ### Shopping
 
 Stepping onto a shop tile (shown below) will allow the player to enter the shop, in which they can purchase or sell items. 
 
-(INSERT SHOPPING HERE)
+![Shopping](imgs/shopping.gif)
 
